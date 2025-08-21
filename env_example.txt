@@ -1,0 +1,27 @@
+# Snake Game Configuration
+# Copy this file to .env and customize your settings
+
+# Game Settings
+GAME_LANGUAGE=en
+GAME_FIELD_SIZE=medium
+GAME_SPEED=normal
+
+# Display Settings
+WINDOW_WIDTH=800
+WINDOW_HEIGHT=600
+
+# Audio Settings
+SOUND_ENABLED=true
+MUSIC_ENABLED=false
+VOLUME_LEVEL=0.7
+
+# Performance Settings
+FPS_LIMIT=60
+VSYNC_ENABLED=true
+
+# Note: This file is for reference only.
+# The game will create its own .env file with your preferences.
+# Your achievements and records are stored separately in:
+# - game_achievements.json
+# - game_records.json
+# - game_settings.json
